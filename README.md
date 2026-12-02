@@ -4,6 +4,7 @@ A modern and responsive personal portfolio website showcasing projects, skills, 
 
 ---
 
+
 ## 👨‍💻 Student Details
 
 - **Name:** Aryan Maurya
